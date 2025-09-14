@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact-Page</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <div class="header__content">
+    <h1>Besoin d'une assistance technique ?</h1>
+    <p>
+      Notre équipe vous accompagne dans la transformation digitale, la gestion de vos infrastructures 
+      et le développement de solutions sur mesure. Profitez d'une expertise locale et d'un suivi 
+      professionnel pour répondre à vos besoins quotidiens. <br>
+      <strong>ISO-TECH SARL</strong>, votre allié pour réussir vos projets technologiques.
+    </p>
+  </div>
+</header>
+
+<!-- ===== CONTACT SECTION ===== -->
+<section class="contact">
+  <div class="contact__intro">
+    <h2>Avez-vous une question ou demande de service ?</h2>
+    <p>
+      Nous sommes là pour vous accompagner dans vos projets technologiques. 
+      N'hésitez pas à nous contacter pour toute question ou demande de service.
+    </p>
+  </div>
+
+  <div class="contact__grid">
+    <!-- LEFT BLOCK (FORM) -->
+    <div class="contact__form">
+      <form action="#" method="post">
+        <div class="form__row">
+          <input type="text" name="fullname" placeholder="Nom complet" required>
+          <select name="gender" required>
+            <option value="">Sexe</option>
+            <option value="femme">Femme</option>
+            <option value="homme">Homme</option>
+            <option value="autre">Autre</option>
+          </select>
+        </div>
+
+        <div class="form__row">
+          <input type="tel" name="phone" placeholder="Téléphone" required>
+          <input type="email" name="email" placeholder="Email" required>
+        </div>
+
+        <div class="form__row">
+          <input type="text" name="activity" placeholder="Activité">
+          <input type="text" name="sector" placeholder="Secteur">
+        </div>
+
+        <div class="form__row">
+          <textarea name="message" placeholder="Votre message..." required></textarea>
+        </div>
+
+        <div class="form__row form__actions">
+          <button type="submit">Envoyer</button>
+        </div>
+      </form>
+    </div>
+
+    <!-- RIGHT BLOCK (INFO) -->
+    <div class="contact__info">
+      <p class="info__title">Nous sommes toujours là pour vous aider</p>
+
+      <div class="info__item">
+        <i class="fas fa-phone-alt"></i> <span>+243 900 000 000</span>
+      </div>
+      <div class="info__item">
+        <i class="fab fa-whatsapp"></i> <span>+243 900 000 000</span>
+      </div>
+      <div class="info__item">
+        <i class="fas fa-envelope"></i> <span>contact@isotech.com</span>
+      </div>
+
+      <hr>
+
+      <div class="info__socials">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer__grid">
+    <div class="footer__col">
+      <img src="assets/isotech_logo.jpg" alt="ISO-TECH Logo" class="footer__logo">
+      <p>ISO-TECH SARL, votre partenaire de confiance pour l'innovation technologique et la transformation digitale.</p>
+    </div>
+
+    <div class="footer__col">
+      <h3>Domaine d'intervention</h3>
+      <ul>
+        <li>Secteur technique</li>
+        <li>Secteur numérique</li>
+        <li>Immigration et consultance</li>
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h3>Contact</h3>
+      <p><i class="fas fa-phone-alt"></i> +243 900 000 000</p>
+      <p><i class="fab fa-whatsapp"></i> +243 900 000 000</p>
+      <p><i class="fas fa-envelope"></i> contact@isotech.com</p>
+    </div>
+  </div>
+
+  <div class="footer__copy">
+    &copy; 2025 ISO-TECH SARL. Tous droits réservés.
+  </div>
+</footer>
+
+<!-- FONT AWESOME -->
+<script src="https://kit.fontawesome.com/yourcode.js" crossorigin="anonymous"></script>
+
+</body>
+</html>
